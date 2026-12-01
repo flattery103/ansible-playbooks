@@ -30,15 +30,19 @@
     # Set vm_list: [] to back up ALL VMs on pve_node.
     # --------------------------------------------------------
     vm_list:
-      - 100
-      - 122
-      - 119
-      - 145
-      - 146
-      - 148
-      - 149
-      - 150
-      - 152
+      - 100  # Pi-hole
+      - 119  # Pulse
+      - 122  # Uptime Kuma
+      - 145  # Nginx Proxy Manager 1
+      - 151  # Nginx Proxy Manager 2
+      - 146  # Apache PHP 1
+      - 114  # Apache PHP 2
+      - 148  # Nginx Static 1
+      - 147  # Nginx Static 2
+      - 149  # Nginx PHP 1
+      - 125  # Nginx PHP 2
+      - 152  # MariaDB 1
+      - 150  # MariaDB 2
 
     pve_node: "pve"
 
